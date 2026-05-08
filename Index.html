@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sell For Wealth</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      background:linear-gradient(180deg,#020b2d,#001b5c,#00aaff);
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+      overflow-x:hidden;
+      color:white;
+    }
+
+    .container{
+      width:100%;
+      max-width:450px;
+      background:rgba(0,0,0,0.25);
+      border:2px solid #00d9ff;
+      border-radius:30px;
+      padding:25px;
+      text-align:center;
+      box-shadow:0 0 35px #00d9ff;
+      backdrop-filter:blur(10px);
+    }
+
+    .logo{
+      width:100%;
+      max-width:320px;
+      margin:auto;
+      display:block;
+      border-radius:20px;
+      box-shadow:0 0 25px #00d9ff;
+    }
+
+    .bonus-text{
+      font-size:38px;
+      font-weight:bold;
+      color:#00ffcc;
+      text-shadow:0 0 15px #00ffd5;
+      margin-top:20px;
+      line-height:1.2;
+    }
+
+    .timer{
+      font-size:85px;
+      font-weight:bold;
+      color:#4bd5ff;
+      text-shadow:0 0 25px #00bfff;
+      margin:25px 0;
+    }
+
+    .live-box{
+      background:rgba(0,0,0,0.35);
+      border-radius:20px;
+      padding:18px;
+      margin-bottom:25px;
+      font-size:24px;
+      border:1px solid rgba(255,255,255,0.1);
+      box-shadow:0 0 15px rgba(0,217,255,0.4);
+    }
+
+    .live-dot{
+      color:red;
+      font-size:26px;
+    }
+
+    .join-btn,
+    .claim-btn{
+      display:block;
+      width:100%;
+      padding:20px;
+      margin-top:18px;
+      border-radius:22px;
+      text-decoration:none;
+      font-size:30px;
+      font-weight:bold;
+      transition:0.3s ease;
+    }
+
+    .join-btn{
+      background:linear-gradient(90deg,#005eff,#5ed0ff);
+      color:white;
+      box-shadow:0 0 25px #00bfff;
+    }
+
+    .join-btn:hover{
+      transform:scale(1.03);
+    }
+
+    .claim-btn{
+      border:3px solid #00d9ff;
+      color:#00d9ff;
+      background:transparent;
+      box-shadow:0 0 20px #00d9ff;
+    }
+
+    .claim-btn:hover{
+      background:rgba(0,217,255,0.1);
+      transform:scale(1.03);
+    }
+
+    .powered{
+      margin-top:28px;
+      color:#9de8ff;
+      font-size:18px;
+    }
+
+    .powered a{
+      color:#00d9ff;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    @media(max-width:500px){
+
+      .bonus-text{
+        font-size:30px;
+      }
+
+      .timer{
+        font-size:70px;
+      }
+
+      .join-btn,
+      .claim-btn{
+        font-size:24px;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LOGO -->
+    <img src="logo.png" alt="Sell For Wealth Logo" class="logo">
+
+    <!-- BONUS TEXT -->
+    <div class="bonus-text">
+      ⚡ DAILY BONUS ACCESS ⚡
+    </div>
+
+    <!-- TIMER -->
+    <div class="timer" id="countdown">
+      00:20
+    </div>
+
+    <!-- LIVE USERS -->
+    <div class="live-box">
+      <span class="live-dot">●</span>
+      LIVE • 210 USERS ONLINE
+    </div>
+
+    <!-- JOIN BUTTON -->
+    <a href="https://t.me/sellforwealth" target="_blank" class="join-btn">
+      JOIN NOW
+    </a>
+
+    <!-- CLAIM BONUS BUTTON -->
+    <a href="https://t.me/yaarwin_game_bot" target="_blank" class="claim-btn">
+      CLAIM BONUS
+    </a>
+
+    <!-- ADS POWERED -->
+    <p class="powered">
+      ADS POWERED BY
+      <a href="https://t.me/BlueOrbitMedia1" target="_blank">
+        @BlueOrbitMedia1
+      </a>
+    </p>
+
+  </div>
+
+  <script>
+    let time = 20;
+
+    setInterval(() => {
+
+      let seconds = time;
+
+      if(seconds < 10){
+        seconds = "0" + seconds;
+      }
+
+      document.getElementById("countdown").innerHTML = `00:${seconds}`;
+
+      time--;
+
+      if(time < 0){
+        time = 20;
+      }
+
+    },1000);
+  </script>
+
+</body>
+</html>
